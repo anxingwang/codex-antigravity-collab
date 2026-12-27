@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-antigravity-collab"
+version = "0.3.0"
+description = "Zero-polling local collaboration bridge between Codex Desktop and Antigravity Desktop with structured Task Brief v2 and automatic receipt push-back."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

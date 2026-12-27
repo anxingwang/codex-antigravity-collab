@@ -1,0 +1,11 @@
+{
+  "name": "codex-antigravity-collab",
+  "version": "0.3.0",
+  "description": "Local Codex Desktop x Antigravity Desktop collaboration bridge with mandatory Task Brief v2, zero-token auto-wake receipt push-back, and dynamic Gemini model selection.",
+  "interface": {
+    "displayName": "Codex x Antigravity Collab",
+    "shortDescription": "Structured Task Brief delegation, zero-polling auto-wake, and dynamic Antigravity model selection"
+  },
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills"
+}

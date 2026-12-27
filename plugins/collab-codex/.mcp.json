@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "codex-antigravity-collab": {
+      "command": "python",
+      "args": ["-m", "mcp.server", "--workspace", "."],
+      "env": {
+        "PYTHONPATH": "src",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
